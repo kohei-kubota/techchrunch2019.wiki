@@ -172,3 +172,7 @@ AirRoomと提携しており、地方と都内を月単位で行き来する必�
 職場だけの環境だけではなく、多角的に働き方を捉え、改善できる箇所を洗い出す必要がある。
 
 これは、不動産領域の事業になるかもしれないが、HRではなく働き方という観点では大分重なる領域
+
+## what3words
+
+https://jp.techcrunch.com/2019/11/20/what3words-subaru-sbi-innovation-fund/?fbclid=IwAR1FTLwFx9bcZaYBASzdflX8No_cFSzftC_2DMcOhb4yAoiRLz81PYyJxS4
